@@ -1,2 +1,2 @@
-![cart_component](https://github.com/user-attachments/assets/03b89c99-a492-44e6-8f2d-61f371b06559)
-![cart_component_depth](https://github.com/user-attachments/assets/eca69210-848a-466f-95b2-b49d67eec430)
+![cart_component](https://github.com/user-attachments/assets/b41d63df-f081-4c65-a741-b66224c4efa5)
+![cart_component_depth](https://github.com/user-attachments/assets/2ce61a0c-e51e-4cc5-904f-aa6df4800642)
